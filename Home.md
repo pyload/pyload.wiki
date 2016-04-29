@@ -13,7 +13,7 @@ ToDo!
 
 ![](http://progressed.io/bar/99?title=copy) ![](http://progressed.io/bar/91?title=link-adaption) ![](http://progressed.io/bar/0?title=update) 
  
-* I think I'm almost done now. Got everything I found! - Some pages was empty 
+* I think I'm almost done now. Got everything I found! - Some pages was empty (~~Tips and Tricks~~ etc.)
 * **I guarantee for nothing! A lot of information have to be corrected maybe. **
 
 
