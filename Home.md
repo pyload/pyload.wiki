@@ -1,3 +1,5 @@
+ ![Image](http://web.archive.org/web/20150217140457im_/http://pyload.org/_media/pyload_logo.png)
+
 Welcome to the pyload wiki!
 
 I'll recreate the old wiki here! 👍 
