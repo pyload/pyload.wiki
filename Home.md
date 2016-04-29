@@ -35,7 +35,7 @@ Despite its strict restriction it is packed full of features just like webinterf
 
 pyLoad is divided into core and clients, to make it easily remote accessible. Currently there are a webinterface, command line interface, a 
 
-GUI written in Qt and an Android client. Screenshots can be found[here](http://web.archive.org/web/20150217140457/http://pyload.org/screenshots).
+GUI written in Qt and an Android client. Screenshots can be found [here](https://github.com/pyload/pyload/wiki/Screenshots).
 
 #### Advantages
 
@@ -49,18 +49,18 @@ Some main advantages at a glance:
 - easily remote accessible via webinterface or 
 
 GUI 
-- free support at [irc](http://web.archive.org/web/20150217140457/http://pyload.org/irc) or [forum](http://web.archive.org/web/20150217140457/http://forum.pyload.org/) 
+- free support at [~~irc~~](https://github.com/pyload/) or [~~forum~~](https://github.com/pyload/pyload/) ~~
 - released under 
 
 GPL 
 
-Below you find an excerpt of pyLoads plugins and features. For more information and some tutorials take a look into the [pyLoad Community Wiki](http://web.archive.org/web/20150217140457/http://pyload.org/wiki).
+Below you find an excerpt of pyLoads plugins and features. For more information and some tutorials take a look into the [pyLoad Community Wiki](https://github.com/pyload/pyload/wiki/).
 
 If you want to support our work you can donate, vote or tell you friends here:   
 
 ## Hoster
 
-Here you find some currently supported hosters. All premium hosters includes freeuser support, of course. For a complete list look [here](http://web.archive.org/web/20150217140457/http://pyload.org/hoster).
+Here you find some currently supported hosters. All premium hosters includes freeuser support, of course. For a complete list look [here](https://github.com/pyload/pyload/wiki/Supported-Hoster).
 
 #### Premium
 
@@ -117,7 +117,7 @@ IRC client or chat messenger.
 
 ##### Captcha Recognition
 
-Automatically process catpchas for some hoster, when tesseract and pil is available or optional uses [CaptchaTrader](http://web.archive.org/web/20150217140457/http://captchatrader.com/) plugin.
+Automatically process catpchas for some hoster, when tesseract and pil is available or optional uses [~~CaptchaTrader~~ (Offline)](http://captchatrader.com/) plugin.
 
 ##### UnRar
 
