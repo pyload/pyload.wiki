@@ -7,7 +7,7 @@ Sitemap:
 * [Download pyLoad](https://github.com/pyload/pyload/wiki/Download)
 * [Screenshots](https://github.com/pyload/pyload/wiki/Screenshots)
 * [Changelog](https://github.com/pyload/pyload/wiki/Changelog)
-* [Installation](https://github.com/pyload/pyload/wiki/Screenshots)
+* [Installation](https://github.com/pyload/pyload/wiki/Installation)
 * [Installing pyLoad on a Router](https://github.com/pyload/pyload/wiki/Install-pyload-on-a-Router)
 * [Configuration](https://github.com/pyload/pyload/wiki/Configuration)
 * [Function Overview](https://github.com/pyload/pyload/wiki/Funktion-Overview)
