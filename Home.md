@@ -8,9 +8,9 @@ I have to fix a lot of links and maybe some details!
 
 Progress:
 
-![](http://progressed.io/bar/10) EN-Version 
+![](http://progressed.io/bar/30?title=copy) ![http://progressed.io/bar/0?title=adaption] EN-Version 
 
-![](http://progressed.io/bar/0) DE-Version
+![](http://progressed.io/bar/0?title=copy) ![http://progressed.io/bar/0?title=adaption] DE-Version
 
 
 
