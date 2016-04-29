@@ -13,7 +13,7 @@ Sitemap:
 * [3.  Mac OS X](https://github.com/pyload/pyload/wiki/Step-by-Step-Installation-(Mac-OS))
 * [4.  Router](https://github.com/pyload/pyload/wiki/Install-pyload-on-a-Router)
 * [Configuration](https://github.com/pyload/pyload/wiki/Configuration)
-* [Function Overview](https://github.com/pyload/pyload/wiki/Funktion-Overview)
+* [Function Overview](https://github.com/pyload/pyload/wiki/Function-Overview)
 * [Supported Hoster in pyLoad](https://github.com/pyload/pyload/wiki/Supported-Hoster)
 * [pyload is not starting](https://github.com/pyload/pyload/wiki/pyload-is-not-starting)
 
