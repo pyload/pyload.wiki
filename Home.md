@@ -11,7 +11,7 @@ ToDo!
 * **update:** Recreate Installation-HowTo? -> git clone ? (Outdated updater.py in [zipped releases](https://github.com/pyload/pyload/releases)??)
 
 
-![](http://progressed.io/bar/99?title=copy) ![](http://progressed.io/bar/99?title=link-adaption) ![](http://progressed.io/bar/0?title=update) 
+![](http://progressed.io/bar/99?title=copy) ![](http://progressed.io/bar/91?title=link-adaption) ![](http://progressed.io/bar/0?title=update) 
  
 * I think I'm almost done now. Got everything I found! - Some pages was empty 
 * **I guarantee for nothing! A lot of information have to be corrected maybe. **
