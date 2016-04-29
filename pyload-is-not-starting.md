@@ -25,4 +25,4 @@ you can exclude that python is the matter.
 If you couldn't find the error, please contact the pyLoad team
 
 - channel pyLoad on freenode 
-- send an email to: info@pyload.org contains the output of console after typing ./pyLoadCore.py
+- send an email to: ~~info@pyload.org~~ contains the output of console after typing ./pyLoadCore.py
