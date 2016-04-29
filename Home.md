@@ -6,7 +6,8 @@ I'll recreate the old wiki here! 👍
 I have to fix a lot of links and maybe some details!
 
 Progress:
-![](http://progressed.io/bar/10) EN-Version
+![](http://progressed.io/bar/10) EN-Version 
+
 ![](http://progressed.io/bar/0) DE-Version
 
 
