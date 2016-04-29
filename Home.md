@@ -10,7 +10,7 @@ I have to fix a lot of links and maybe some details!
 
 Progress:
 
-![](http://progressed.io/bar/70?title=copy) ![](http://progressed.io/bar/0?title=adaption) EN-Version 
+![](http://progressed.io/bar/70?title=copy) ![](http://progressed.io/bar/5?title=adaption) EN-Version 
 
 
 
