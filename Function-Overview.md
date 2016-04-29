@@ -24,7 +24,7 @@ Currently pyLoad has the following Functions / properties (_**Version 0.4.9** _)
 
 <td class="col0">Reading Links from encryption-services:</td>
 
-<td class="col1 centeralign"> ![](http://progressed.io/bar/1)![](/web/20150909100456im_/http://pyload.org/_media/able.png)</td>
+<td class="col1 centeralign"> ![](/web/20150909100456im_/http://pyload.org/_media/able.png)</td>
 
 <td class="col2 centeralign">![](/web/20150909100456im_/http://pyload.org/_media/able.png)</td>
 
