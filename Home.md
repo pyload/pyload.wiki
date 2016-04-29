@@ -4,11 +4,12 @@ Welcome to pyload-Wiki!
 
 ###  At the moment this is a 1:1 copy from the old website (almost)
 ToDo!
-* ~~I have to copy the whole content!~~(Done)
-* ~~I have to fix a lot of links and maybe some details!~~ (Done)
-* Someone (the community?) has to correct outdated information! (I don't know enough about pyload)
+* ~~**copy:** I have to copy the whole content!~~(Done)
+* ~~**link-adaption:** I have to fix a lot of links and maybe some details!~~ (Done)
+* **update:** Someone (the community?) has to correct outdated information! (I don't know enough about pyload)
+* **update:** Refill the ["Supported Hoster"-List](https://github.com/pyload/pyload/wiki/Supported-Hoster)
+* **update:** Recreate Installation-HowTo? -> git clone ? (Outdated updater.py? [zipped releases?](https://github.com/pyload/pyload/releases))
 
-Progress:
 
 ![](http://progressed.io/bar/99?title=copy) ![](http://progressed.io/bar/99?title=link-adaption) ![](http://progressed.io/bar/0?title=update) 
  
@@ -17,6 +18,7 @@ Progress:
 
 
 best wishes: Jonn3y
+
 ---------------------------------------------------------------------------
 
 ### Overview
@@ -32,9 +34,7 @@ This wiki is the first resource to go when you want information or when you need
 pyLoad is a fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links. It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).  
 Despite its strict restriction it is packed full of features just like webinterface, captcha recognition, unrar and much more.   
 
-pyLoad is divided into core and clients, to make it easily remote accessible. Currently there are a webinterface, command line interface, a 
-
-GUI written in Qt and an Android client. Screenshots can be found [here](https://github.com/pyload/pyload/wiki/Screenshots).
+pyLoad is divided into core and clients, to make it easily remote accessible. Currently there are a webinterface, command line interface, a GUI written in Qt and an Android client. Screenshots can be found [here](https://github.com/pyload/pyload/wiki/Screenshots).
 
 #### Advantages
 
@@ -45,13 +45,9 @@ Some main advantages at a glance:
 - features many One-Click-Hoster 
 - including premium support, captcha recognition, reconnect feature 
 - DLC, CCF, RSDF support 
-- easily remote accessible via webinterface or 
-
-GUI 
+- easily remote accessible via webinterface or GUI 
 - free support at [~~irc~~](https://github.com/pyload/) or [~~forum~~](https://github.com/pyload/pyload/) ~~
-- released under 
-
-GPL 
+- released under GPL 
 
 Below you find an excerpt of pyLoads plugins and features. For more information and some tutorials take a look into the [pyLoad Community Wiki](https://github.com/pyload/pyload/wiki/).
 
@@ -90,19 +86,15 @@ Here you find some currently supported hosters. All premium hosters includes fre
 
 ##### Webinterface
 
-Modern webinterface with nice 
-
-AJAX support, written in django.
+Modern webinterface with nice AJAX support, written in django.
 
 ##### Command Line Interface
 
 Control pyLoad from your terminal. (not working on windows)
 
-##### Graphical User Interface
+##### Graphical User Interface 
 
-GUI written in pyQt available for every 
-
-OS.
+GUI written in pyQt available for every OS.
 
 ##### Android Client
 
