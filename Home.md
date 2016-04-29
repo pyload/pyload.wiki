@@ -16,7 +16,7 @@ Progress:
 
 ---------------------------------------------------------------------------
 
-### [Overview]()
+### Overview
 
 ### 
 
@@ -27,7 +27,7 @@ This wiki is the first resource to go when you want information or when you need
 ---------------------------------------------------------------------------
  ![Image](http://web.archive.org/web/20150217140457im_/http://pyload.org/_media/pyload_logo.png)
 
-#### [Introduction]()
+#### Introduction
 
 pyLoad is a fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links. It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).  
 Despite its strict restriction it is packed full of features just like webinterface, captcha recognition, unrar and much more.   
@@ -36,7 +36,7 @@ pyLoad is divided into core and clients, to make it easily remote accessible. Cu
 
 GUI written in Qt and an Android client. Screenshots can be found[here](http://web.archive.org/web/20150217140457/http://pyload.org/screenshots).
 
-#### [Advantages]()
+#### Advantages
 
 Some main advantages at a glance:
 
@@ -57,11 +57,11 @@ Below you find an excerpt of pyLoads plugins and features. For more information 
 
 If you want to support our work you can donate, vote or tell you friends here:   
 
-## [Hoster]()
+## Hoster
 
 Here you find some currently supported hosters. All premium hosters includes freeuser support, of course. For a complete list look [here](http://web.archive.org/web/20150217140457/http://pyload.org/hoster).
 
-#### [Premium]()
+#### Premium
 
 - Rapidshare.com 
 - Netload.in 
@@ -74,7 +74,7 @@ Here you find some currently supported hosters. All premium hosters includes fre
 - Megaupload 
 - Filesonic 
 
-#### [Free only]()
+#### Free only
 
 - Zippyshare 
 - files.mail.ru 
@@ -86,42 +86,42 @@ Here you find some currently supported hosters. All premium hosters includes fre
 - ShareCx 
 - XDCC 
 
-## [Features]()
+## Features
 
-##### [Webinterface]()
+##### Webinterface
 
 Modern webinterface with nice 
 
 AJAX support, written in django.
 
-##### [Command Line Interface]()
+##### Command Line Interface
 
 Control pyLoad from your terminal. (not working on windows)
 
-##### [Graphical User Interface]()
+##### Graphical User Interface
 
 GUI written in pyQt available for every 
 
 OS.
 
-##### [Android Client]()
+##### Android Client
 
 Let you control pyLoad from your smarthphone.
 
-##### [IRC, XMPP Interface]()
+##### IRC, XMPP Interface
 
 Control pyLoad with your 
 
 IRC client or chat messenger.
 
-##### [Captcha Recognition]()
+##### Captcha Recognition
 
 Automatically process catpchas for some hoster, when tesseract and pil is available or optional uses [CaptchaTrader](http://web.archive.org/web/20150217140457/http://captchatrader.com/) plugin.
 
-##### [Unrar]()
+##### UnRar
 
 Automatically unrar your downloaded files when they are finished.
 
-##### [Click and Load 2 + FlashGot]()
+##### Click and Load 2 + FlashGot
 
 JDownloaders Click and Load Support (only working when pyLoad runs locally)
