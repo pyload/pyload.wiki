@@ -6,7 +6,7 @@ Sitemap:
 # Information & Installing pyLoad
 * Download pyLoad
 * Screenshots
-* Changelog
+* [Changelog](https://github.com/pyload/pyload/wiki/Changelog)
 * Installation
 * Installing pyLoad on a Router
 * Configuration
