@@ -6,11 +6,11 @@ Welcome to pyload-Wiki!
 ToDo!
 * ~~I have to copy the whole content!~~(Done)
 * ~~I have to fix a lot of links and maybe some details!~~ (Done)
-* Someone (the community?) has to correct outdated information!
+* Someone (the community?) has to correct outdated information! (I don't know enough about pyload)
 
 Progress:
 
-![](http://progressed.io/bar/99?title=copy) ![](http://progressed.io/bar/99?title=adaption) 
+![](http://progressed.io/bar/99?title=copy) ![](http://progressed.io/bar/99?title=adaption) ![](http://progressed.io/bar/0?title=update) 
  
 * I think I'm almost done now. Got everything I found! - Some pages was empty 
 * **I guarantee for nothing! A lot of information have to be corrected maybe. **
