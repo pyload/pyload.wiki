@@ -14,7 +14,7 @@ Sitemap:
 * [Installing pyLoad on a Router](https://github.com/pyload/pyload/wiki/Install-pyload-on-a-Router)
 * [Configuration](https://github.com/pyload/pyload/wiki/Configuration)
 * [Function Overview](https://github.com/pyload/pyload/wiki/Funktion-Overview)
-* Supported Hoster in pyLoad
+* [Supported Hoster in pyLoad](https://github.com/pyload/pyload/wiki/Supported-Hoster)
 * [pyload is not starting](https://github.com/pyload/pyload/wiki/pyload-is-not-starting)
 
 # Using pyLoad
