@@ -17,7 +17,7 @@ yum install python
 
 - Install [python-pycurl](http://pycurl.sourceforge.net/) 
 
-##### [Install development version]()
+##### Install development version
 
 As pyLoad is under heavy development you may consider to get the development version of pyLoad. This version includes the newest features and fixes, but may also come with new bugs and problems. In short it may not be stable.
 
