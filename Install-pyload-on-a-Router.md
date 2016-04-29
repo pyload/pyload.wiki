@@ -1,4 +1,4 @@
-### [1. pyload on a Router?]()
+### 1. pyload on a Router?
 
 The advantage in installing pyLoad on a Router is quite obvious: You don`t need to run your Computer several hours to make your Downloads. Your electricity saving Router can do this for you.  
 As pyLoad is written in python, it is possible to install it on a Router (if it supports this). The Router needs also a USB-connection for a Harddrive and you need a USB-Harddrive.
@@ -9,9 +9,9 @@ You can install pyLoad on the following Routers/NAS-Devices:
 - the Buffalo Linkstation live v3 and pro v3 
 - NAS-Devices with Optware (like Conceptronic and D-Link) 
 
-### [2. Installation]()
+### 2. Installation
 
-#### [2.1 Asus]()
+#### 2.1 Asus
 
 On the Router have a special Firmware (Linux) to be installed, which adds many functions for the Router, like
 
@@ -19,19 +19,19 @@ On the Router have a special Firmware (Linux) to be installed, which adds many f
 - Website-Server 
 - and: pyLoad support 
 
-#### [installing pyLoad]()
+#### installing pyLoad
 
-[Manual from FastJack, translated to English by !gm](http://web.archive.org/web/20150907175513/http://wl500g.info/showthread.php?t=21844)
+[Manual from FastJack, translated to English by !gm](http://wl500g.info/showthread.php?t=21844)
 
-Tip: Text files can be edited with nano [File]. A line can be deleted with Ctrl+k
+> Tip: Text files can be edited with nano [File]. A line can be deleted with Ctrl+k
 
-#### [2.2 Buffalo LinkStation]()
+#### 2.2 Buffalo LinkStation
 
-There is no Danger for your Router. Changes can be simple be made reversed by deleting the pyLoad folder.
+> There is no Danger for your Router. Changes can be simple be made reversed by deleting the pyLoad folder.
 
 1. Opening the Box
 
-To make it possible to connect to the Box with telnet, you need to Download the[acp_commander](http://web.archive.org/web/20150907175513/http://downloads.nas-central.org/TOOLS/ALL_LS_KB_ARM9/ACP_COMMANDER/acp_commander.jar) and save it on your PC.
+To make it possible to connect to the Box with telnet, you need to Download the [acp_commander](http://downloads.nas-central.org/TOOLS/ALL_LS_KB_ARM9/ACP_COMMANDER/acp_commander.jar) and save it on your PC.
 
 Be sure to have java installed. Then open with start-run-cmd the windows command line and go to the acp_commander folder. then type:
 
@@ -69,7 +69,7 @@ Now you can download the rest of the packages:
 
 3. Download the newest Version of pyLoad
 
-[http://bitbucket.org/spoob/pyload/get/default.zip](http://web.archive.org/web/20150907175513/http://bitbucket.org/spoob/pyload/get/default.zip)
+[http://bitbucket.org/spoob/pyload/get/default.zip](http://bitbucket.org/spoob/pyload/get/default.zip)
 
 just Download and extract it on the harddrive of your box.
 
@@ -102,7 +102,7 @@ Thats all, have fun with pyLoad.
 
 Greets, N3m3515
 
-### [Linkstation-Autostart]()
+### Linkstation-Autostart
 
 _Chapter 1_ - The Init-File /etc/init.d/rcS
 
@@ -112,13 +112,13 @@ vi /etc/init.d/rcS
 
 To Edit press “i”, save and exit with ESC than ZZ(Shift+zz)!
 
-[![img534.imageshack.us_img534_2543_rcsq.jpg](http://web.archive.org/web/20150907175513im_/http://pyload.org/lib/exe/fetch.php?hash=fe6e75&media=http%3A%2F%2Fimg534.imageshack.us%2Fimg534%2F2543%2Frcsq.jpg) "img534.imageshack.us_img534_2543_rcsq.jpg"](http://web.archive.org/web/20150907175513/http://pyload.org/lib/exe/fetch.php?hash=fe6e75&media=http%3A%2F%2Fimg534.imageshack.us%2Fimg534%2F2543%2Frcsq.jpg)
+![img534.imageshack.us_img534_2543_rcsq.jpg](http://web.archive.org/web/20150907175513im_/http://pyload.org/lib/exe/fetch.php?hash=fe6e75&media=http%3A%2F%2Fimg534.imageshack.us%2Fimg534%2F2543%2Frcsq.jpg)
 
 _Chapter 2_ - The Start-Script
 
 Download the S90pyload-Script(Forum) and copy it to your “share”-Folder.
 
-[http://forum.pyload.org/viewtopic.php?f=9&t=83](http://web.archive.org/web/20150907175513/http://forum.pyload.org/viewtopic.php?f=9&t=83)
+[~~Pyload Forum~~(Offline)](http://web.archive.org/web/20150907175513/http://forum.pyload.org/viewtopic.php?f=9&t=83)
 
 Change the Fileextension from *.sh.txt to *.sh and copy to /etc/rc.d/extensions/
 
@@ -134,7 +134,7 @@ In S90pyload.sh change the Path to your Pyload-Installation(with vi!).
 
 vi /etc/rc.d/extensionsS90pyload.sh
 
-[![img4.imageshack.us_img4_6045_s90pyload.jpg](http://web.archive.org/web/20150907175513im_/http://pyload.org/lib/exe/fetch.php?hash=6b6003&media=http%3A%2F%2Fimg4.imageshack.us%2Fimg4%2F6045%2Fs90pyload.jpg) "img4.imageshack.us_img4_6045_s90pyload.jpg"](http://web.archive.org/web/20150907175513/http://pyload.org/lib/exe/fetch.php?hash=6b6003&media=http%3A%2F%2Fimg4.imageshack.us%2Fimg4%2F6045%2Fs90pyload.jpg)
+![img4.imageshack.us_img4_6045_s90pyload.jpg](http://web.archive.org/web/20150907175513im_/http://pyload.org/lib/exe/fetch.php?hash=6b6003&media=http%3A%2F%2Fimg4.imageshack.us%2Fimg4%2F6045%2Fs90pyload.jpg)
 
 _Chapter 3_ - Alternative Configfolder
 
@@ -170,11 +170,11 @@ nano configdir
 
 Now type in the new Cofigfolder /mnt/disk1/optware/.pyload/ and save.
 
-After the next Reboot, Pyload and its Webinterface should be Available. ![8-)](http://web.archive.org/web/20150907175513im_/http://pyload.org/lib/images/smileys/icon_cool.gif) Greets ZeroCoolRiddler
+After the next Reboot, Pyload and its Webinterface should be Available. Greets ZeroCoolRiddler
 
-#### [2.3 NAS-Devices with Optware]()
+#### 2.3 NAS-Devices with Optware
 
 There are tutorials available in English and German:
 
-- Englisch [nas-tweaks.net](http://web.archive.org/web/20150907175513/http://nas-tweaks.net/220/installation-of-pyload-on-optware/) 
-- Deutsch [wolf-u.li](http://web.archive.org/web/20150907175513/http://wolf-u.li/3921/installation-von-pyload-unter-optware-auf-dem-nas/)
+- Englisch [nas-tweaks.net](http://nas-tweaks.net/220/installation-of-pyload-on-optware/) 
+- Deutsch [wolf-u.li](http://wolf-u.li/3921/installation-von-pyload-unter-optware-auf-dem-nas/)
