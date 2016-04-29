@@ -10,7 +10,7 @@ Progress:
 
 ![](http://progressed.io/bar/70?title=copy) ![](http://progressed.io/bar/0?title=adaption) EN-Version 
 
-![](http://progressed.io/bar/0?title=copy) ![](http://progressed.io/bar/0?title=adaption) DE-Version
+![](http://progressed.io/bar/0?title=copy) ![](http://progressed.io/bar/0?title=adaption) ~~DE-Version~~
 
 
 
