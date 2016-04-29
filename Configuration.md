@@ -24,7 +24,7 @@ A short description for every setting
 
 <tr class="row1">
 
-<th class="col0" colspan="3">[remote]</th>
+<th class="col0" colspan="1">[remote]</th>
 
 </tr>
 
