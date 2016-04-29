@@ -10,7 +10,7 @@ ToDo!
 
 Progress:
 
-![](http://progressed.io/bar/99?title=copy) ![](http://progressed.io/bar/99?title=adaption) ![](http://progressed.io/bar/0?title=update) 
+![](http://progressed.io/bar/99?title=copy) ![](http://progressed.io/bar/99?title=link-adaption) ![](http://progressed.io/bar/0?title=update) 
  
 * I think I'm almost done now. Got everything I found! - Some pages was empty 
 * **I guarantee for nothing! A lot of information have to be corrected maybe. **
