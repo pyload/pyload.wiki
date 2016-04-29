@@ -12,4 +12,4 @@
 
 ### [pyLoad CLI]()
 
-Test![Image](http://web.archive.org/web/20150909154542im_/http://pyload.org/_media/cli.png)
+![Image](http://web.archive.org/web/20150909154542im_/http://pyload.org/_media/cli.png)
