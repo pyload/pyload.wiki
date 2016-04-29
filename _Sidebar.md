@@ -11,7 +11,7 @@ Sitemap:
 * [1.  Windows](https://github.com/pyload/pyload/wiki/Step-by-Step-Installation-(Windows))
 * [2.  Linux](https://github.com/pyload/pyload/wiki/Step-by-Step-Installation-(Linux))
 * [3.  Mac OS X](https://github.com/pyload/pyload/wiki/Step-by-Step-Installation-(Mac-OS))
-* [Installing pyLoad on a Router](https://github.com/pyload/pyload/wiki/Install-pyload-on-a-Router)
+* [4.  Installing pyLoad on a Router](https://github.com/pyload/pyload/wiki/Install-pyload-on-a-Router)
 * [Configuration](https://github.com/pyload/pyload/wiki/Configuration)
 * [Function Overview](https://github.com/pyload/pyload/wiki/Funktion-Overview)
 * [Supported Hoster in pyLoad](https://github.com/pyload/pyload/wiki/Supported-Hoster)
