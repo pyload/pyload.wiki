@@ -21,10 +21,10 @@ To install pyLoad you will have to to the following:
 
 Depending on your operating system see the following pages for a detailed installation instruction.
 
-[Step-by-step for Linux](http://web.archive.org/web/20150908095212/http://pyload.org/pyload_stepbystep_linux)
+[Step-by-step for Linux](https://github.com/pyload/pyload/wiki/Step-by-Step-Installation-(Linux))
 
-[Step-by-step for Windows](http://web.archive.org/web/20150908095212/http://pyload.org/pyload_stepbystep_windows)
+[Step-by-step for Windows](https://github.com/pyload/pyload/wiki/Step-by-Step-Installation-(Windows))
 
-[Step-by-step for Mac OS](http://web.archive.org/web/20150908095212/http://pyload.org/pyload_stepbystep_mac)
+[Step-by-step for Mac OS](https://github.com/pyload/pyload/wiki/Step-by-Step-Installation-(Mac-OS))
 
-[Step-by-step for Router](http://web.archive.org/web/20150908095212/http://pyload.org/installing_pyload_on_a_router)
+[Step-by-step for Router](https://github.com/pyload/pyload/wiki/Install-pyload-on-a-Router)
