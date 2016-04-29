@@ -1,34 +1,33 @@
  ![Image](http://web.archive.org/web/20150217140457im_/http://pyload.org/_media/pyload_logo.png)
 
-Welcome to the pyload wiki!
+Welcome to pyload-Wiki!
 
-I'll recreate the old wiki here! 👍 
-
-# At the moment this is a 1:1 Copy from the old website
-
-I have to fix a lot of links and maybe some details!
+###  At the moment this is a 1:1 copy from the old website (almost)
+ToDo!
+* ~~I have to copy the whole content!~~(Done)
+* ~~I have to fix a lot of links and maybe some details!~~ (Done)
+* Someone (the community?) has to correct outdated information!
 
 Progress:
 
-![](http://progressed.io/bar/70?title=copy) ![](http://progressed.io/bar/5?title=adaption) EN-Version 
+![](http://progressed.io/bar/99?title=copy) ![](http://progressed.io/bar/99?title=adaption) 
+ 
+* I think I'm almost done now. Got everything I found! - Some pages was empty 
+* **I guarantee for nothing! A lot of information have to be corrected maybe. **
 
 
-
-
+best wishes: Jonn3y
 ---------------------------------------------------------------------------
 
 ### Overview
 
-### 
-
 This wiki is the first resource to go when you want information or when you need help for pyLoad. The wiki is open to everyone so be encourage to edit the pages and contribute to the wiki.
 
- -- SiteMap moved to the side --->
-
 ---------------------------------------------------------------------------
- ![Image](http://web.archive.org/web/20150217140457im_/http://pyload.org/_media/pyload_logo.png)
 
-#### Introduction
+// Now follows the old pyload.org mainpage!
+
+#### Introduction 
 
 pyLoad is a fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links. It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).  
 Despite its strict restriction it is packed full of features just like webinterface, captcha recognition, unrar and much more.   
