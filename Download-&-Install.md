@@ -17,13 +17,13 @@ The windows build has no dependencies and is portable. Just extract and start.
 * * *
 
   
-pyload-v0.4.9-all.deb[Download](http://web.archive.org/web/20151011161805/http://get.pyload.org/get/ubuntu)
+pyload-v0.4.9-all.deb [Download](http://web.archive.org/web/20151011161805/http://get.pyload.org/get/ubuntu)
 
 Just install via Packagemanager or with command-line:
 
 dpkg -i pyload-v0.4.9-all.deb
 
-pyload-cli-v0.4.9-all.deb[Download](http://web.archive.org/web/20151011161805/http://get.pyload.org/get/ubuntu-cli)
+pyload-cli-v0.4.9-all.deb [Download](http://web.archive.org/web/20151011161805/http://get.pyload.org/get/ubuntu-cli)
 
 This package comes without 
 
@@ -45,7 +45,7 @@ yaourt -S pyload
 * * *
 
   
-pyload-v0.4.9-noarch.ipk[Download](http://web.archive.org/web/20151011161805/http://get.pyload.org/get/ipkg)
+pyload-v0.4.9-noarch.ipk [Download](http://web.archive.org/web/20151011161805/http://get.pyload.org/get/ipkg)
 
 If you own a router or NAS with IPKG installed you can use this package. pyLoad will be installed under /opt, please make sure that this is your IPKG installation folder.
 
