@@ -18,13 +18,13 @@ Sitemap:
 * [pyload is not starting](https://github.com/pyload/pyload/wiki/pyload-is-not-starting)
 
 # Using pyLoad
-* The big manual (documentation)
+* ~~The big manual (documentation)~~
 * [Frequently Asked Questions (FAQ)](https://github.com/pyload/pyload/wiki/Frequently-Asked-Questions-(FAQ))
-* Tips and Tricks
+* ~~Tips and Tricks~~
 * [Reconnect](https://github.com/pyload/pyload/wiki/Reconnect)
-* Problems with current Hg version
+* ~~Problems with current Hg version~~
 
 # Customizing pyLoad
-* Talk to other users and the pyLoad team in the IRC channel
-* Submit bugs and feature wishes
+* ~~Talk to other users and the pyLoad team in the IRC channel~~
+* [Submit bugs and feature wishes](https://github.com/pyload/pyload/issues)
 * [Development Resources](https://github.com/pyload/pyload/wiki/Development)
