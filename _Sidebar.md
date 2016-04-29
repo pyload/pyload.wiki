@@ -1,7 +1,3 @@
-Sitemap:
-
-***
-
 
 # Information & Installing pyLoad
 * [Download pyLoad](https://github.com/pyload/pyload/wiki/Download)
