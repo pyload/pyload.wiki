@@ -53,40 +53,42 @@ If you own a router or NAS with IPKG installed you can use this package. pyLoad 
 ipkg install wget tesseract-ocr tesseract-ocr-lang-eng ossp-js unrar
 
 `wget http://get.pyload.org/static/pyload-v0.4.9-noarch.ipk`
-ipkg install pyload-v0.4.9-noarch.ipk
-pyLoadCore -s [For setup, dont copy this message in brackets!]
 
-#### [![Image](http://web.archive.org/web/20151011161805im_/http://pyload.org/_media/logo:android_logo.png)Android Client]()
+`ipkg install pyload-v0.4.9-noarch.ipk`
+
+`pyLoadCore -s`
+
+#### ![Image](http://web.archive.org/web/20151011161805im_/http://pyload.org/_media/logo:android_logo.png)Android Client
 
 * * *
 
   
-[to market](http://web.archive.org/web/20151011161805/https://market.android.com/details?id=org.pyload.android.client)
+[to market](https://f-droid.org/repository/browse/?fdid=org.pyload.android.client
 
-You can get the Android client from the market.
+You can get the Android client from ~~the market~~/F-Droid.
 
 #### [![Image](http://web.archive.org/web/20151011161805im_/http://pyload.org/_media/logo:ios_logo.png)iOS Client]()
 
 * * *
 
   
-[to iTunes store](http://web.archive.org/web/20151011161805/http://itunes.apple.com/us/app/pyload-control/id561045260)
+[to iTunes store](https://itunes.apple.com/de/app/pyload-fur-ios/id799697539?mt=8)
 
 You can get the “pyLoad Control” app from the iTunes store.
 
-#### [![Image](http://web.archive.org/web/20151011161805im_/http://pyload.org/_media/logo:python_logo.png)Source Code - Platform Independent]()
+#### ![Image](http://web.archive.org/web/20151011161805im_/http://pyload.org/_media/logo:python_logo.png)Source Code - Platform Independent
   
-pyload-src-v0.4.9.zip[Download](http://web.archive.org/web/20151011161805/http://get.pyload.org/get/src/)
+pyload-src-v0.4.9.zip [Download](https://github.com/pyload/pyload/releases/download/v0.4.9/pyload-src-v0.4.9.zip)
 
 The source code runs on every system with python and all dependencies installed, you can use it when there is no package for your 
 
-OS. Before installing you should read some of the tutorials [here](http://web.archive.org/web/20151011161805/http://pyload.org/how_to_install_pyload).
+OS. Before installing you should read some of the tutorials [here](https://github.com/pyload/pyload/wiki/Installation).
 
 #### [![Image](http://web.archive.org/web/20151011161805im_/http://pyload.org/_media/logo:hg_logo.png)Github]()
 
 
   
-The sourcecode and the issue tracker of pyLoad are located on [Github](http://web.archive.org/web/20151011161805/https://github.com/pyload/pyload).
+The sourcecode and the issue tracker of pyLoad are located on [Github](https://github.com/pyload/pyload).
 
 You can copy the git repository with:
 
