@@ -1,16 +1,16 @@
-### [Term]()
+### Term
 
 The term “Reconnect” means the delink and rebuild of the Internet connection. In this way you get a new IP-Adress from your Internet-Provider, thus means that the Filehoster does not recognize you anymore and you don`t have to take waiting time between the Downloads.
 
-### [Reconnect-Methods]()
+### Reconnect-Methods
 
 The Reconnect-Method is standardly loaded from the reconnect.sh, that you need to create in the pyload directory
 
 The Method is generally a shell script containing CURL commands asking to your routers to reset the Internet connection.
 
-For many routers you only need some curl commands in the script, you find them for many routers here: [http://reconnect.thau-ex.de/zyxel/](http://web.archive.org/web/20150908125151/http://reconnect.thau-ex.de/zyxel/)
+For many routers you only need some curl commands in the script, you find them for many routers here: [http://reconnect.thau-ex.de/zyxel/](http://reconnect.thau-ex.de/zyxel/)
 
-##### [Location of script]()
+##### Location of script
 
 The reconnect script can be anywhere !
 
@@ -23,7 +23,7 @@ Example of Method configuration:
 - _/home/user/script/reconnect.sh_: Full path to reconnect.sh script in directory /home/user/script 
 - _./reconnect.sh_: Relative path to reconnect.sh script in the pyload directory. 
 
-### [Triggering of reconnect]()
+### Triggering of reconnect
 
 pyload constantly checks if a reconnect is required. pyload triggers a reconnect (=calls the reconnect script) only if these conditions are satisfied:
 
@@ -38,7 +38,7 @@ If all conditions statisfy, the following sequence is executed:
 2. the reconnect script 
 3. the hook “after reconnect” is executed. 
 
-### [Reconnect time]()
+### Reconnect time
 
 “Start” and “End” configuration values define a range of time in which a reconnect can occur.
 
@@ -49,7 +49,7 @@ Three solutions:
 
 - **ALWAYS**: if Start value is equals to End value (e.g.: Start=0:00; End=0:00) then the reconnect can occur. The current time is not checked. 
 
-### [FAQ]()
+### FAQ
 
 **What's going on if a reconnect “needs” to be triggered and there are still working downloads ? pyload waits than all downloads are finished before triggering? Or does not care and the downloads will restart ?**
 
