@@ -24,9 +24,7 @@
 API, more Information here: [http://docs.pyload.org](http://web.archive.org/web/20151015032522/http://docs.pyload.org/) 
 - Swedisch translation 
 - Commandline File-checker 
-- Dropped 
-
-GUI, since no one maintaining it 
+- Dropped GUI, since no one maintaining it 
 - Internal optimisations and fixes 
 
 ###### 0.4.6
@@ -51,18 +49,14 @@ GUI, since no one maintaining it
 - much faster connection for the clients, especially over slow internet 
 - pyLoad Android client 
 - [CaptchaTrader](http://web.archive.org/web/20151015032522/http://captchatrader.com/) Plugin 
-- Captcha input via 
-
-IRC, XMMP, Android 
+- Captcha input via IRC, XMMP, Android 
 - many bugfixes 
 
 ###### 0.4.4
 
 - multiple connections for each download (chunks) 
 - download resume 
-- 
-
-GUI: overview page 
+- GUI: overview page 
 - Webinterface: remove finished links with one click 
 - proxies, downloadspeed limitation 
 - new translations 
@@ -73,16 +67,12 @@ GUI: overview page
 
 - improved XDCC support 
 - fixed bugs in hoster plugins 
-- advanced and improved 
-
-GUI interface (client) 
+- advanced and improved GUI interface (client) 
 - new filebrowser 
 - new hoster, i.e. files.mail.ru, dl.free.fr, etc. 
 - fixed memory leaks 
 - new built-in daemon mode 
-- Windows version with included 
-
-JS engine (complete ClickNLoad support) 
+- Windows version with included JS engine (complete ClickNLoad support) 
 - improved accout management 
 
 ###### 0.4.2
@@ -95,9 +85,7 @@ JS engine (complete ClickNLoad support)
 
 - Hotfile, Fileserv Premium 
 - Plugin Updater 
-- 
-
-GUI can start a Core internal 
+- GUI can start a Core internal 
 - many little fixes and improvements 
 - german, italian, polish Translation 
 - a js engine(Spidermonkey, ossp-js) for some CNL links will be used 
@@ -108,9 +96,7 @@ GUI can start a Core internal
 - many internal changes and improvements 
 - new config dir ~/.pyload 
 - HotFolder plugin 
-- 
-
-IRC, XMPP Client 
+- IRC, XMPP Client 
 - Unrar plugin 
 - Online Check for some hoster 
 - configs and accounts editable over clients 
@@ -119,9 +105,7 @@ IRC, XMPP Client
 
 - implemented JD's Click'n'Load v2 
 - Flashgot support 
-- better 
-
-GUI updating 
+- better GUI updating 
 - prepared translation 
 - resume downloads 
 - better system check 
@@ -132,9 +116,7 @@ GUI updating
 
 - client ↔ core connection over XMLRPC 
 - rewritten webinterface 
-- rewritten 
-
-GUI 
+- rewritten GUI 
 - added and updated plugins 
 - hooksystem + external scripts (sh, bat, etc.) 
 - adjustable downloadspeed 
