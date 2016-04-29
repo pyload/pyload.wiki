@@ -24,3 +24,6 @@
 * ~~Talk to other users and the pyLoad team in the IRC channel~~
 * [Submit bugs and feature wishes](https://github.com/pyload/pyload/issues)
 * [Development Resources](https://github.com/pyload/pyload/wiki/Development)
+
+#Wiki
+* [ToDo](https://github.com/pyload/pyload/wiki/Wiki-ToDo!)
