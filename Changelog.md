@@ -11,12 +11,8 @@
 - Fixed download chunks on Windows 
 - Improved download performance for high bandwith connections 
 - [JSON-Api](http://web.archive.org/web/20151015032522/http://docs.pyload.org/access_api.html#using-http-json), usable by external applications 
-- e.g [FlexGet](http://web.archive.org/web/20151015032522/http://flexget.com/wiki) for automatic 
-
-RSS feed downloading 
-- 
-
-GUI is working again, but may be unstable 
+- e.g [FlexGet](http://web.archive.org/web/20151015032522/http://flexget.com/wiki) for automatic RSS feed downloading 
+- GUI is working again, but may be unstable 
 - many new plugins by zoidberg, see [http://pyload.org/hoster](http://web.archive.org/web/20151015032522/http://pyload.org/hoster) for complete listing 
 
 ###### 0.4.7
