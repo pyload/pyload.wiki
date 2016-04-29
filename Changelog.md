@@ -10,10 +10,10 @@
 
 - Fixed download chunks on Windows 
 - Improved download performance for high bandwith connections 
-- [JSON-Api](http://web.archive.org/web/20151015032522/http://docs.pyload.org/access_api.html#using-http-json), usable by external applications 
-- e.g [FlexGet](http://web.archive.org/web/20151015032522/http://flexget.com/wiki) for automatic RSS feed downloading 
+- [JSON-Api(web.archive.org)](http://web.archive.org/web/20151015032522/http://docs.pyload.org/access_api.html#using-http-json), usable by external applications 
+- e.g [FlexGet](http://flexget.com/wiki) for automatic RSS feed downloading 
 - GUI is working again, but may be unstable 
-- many new plugins by zoidberg, see [http://pyload.org/hoster](http://web.archive.org/web/20151015032522/http://pyload.org/hoster) for complete listing 
+- many new plugins by zoidberg, see [Hoster-List](https://github.com/pyload/pyload/wiki/Supported-Hoster) for complete listing 
 
 ###### 0.4.7
 
@@ -21,7 +21,7 @@
 - Important: **Empty Browser Cache** after updating! 
 - Centralised, documented 
 
-API, more Information here: [http://docs.pyload.org](http://web.archive.org/web/20151015032522/http://docs.pyload.org/) 
+API, more Information here: [http://docs.pyload.org (web.archive.org)](http://web.archive.org/web/20151015032522/http://docs.pyload.org/) 
 - Swedisch translation 
 - Commandline File-checker 
 - Dropped GUI, since no one maintaining it 
@@ -32,9 +32,9 @@ API, more Information here: [http://docs.pyload.org](http://web.archive.org/web
 - little improvements for CLI and webinterface, therefor reload Queue with **CTRL+R** or **clear browser cache** 
 - supporting rhino as js engine 
 - some new plugins X7.to, Wupload.com etc 
-- multihoster Plugins, [real-debrid.com](http://web.archive.org/web/20151015032522/http://real-debrid.com/), [rehost.to](http://web.archive.org/web/20151015032522/http://rehost.to/) 
+- multihoster Plugins, [real-debrid.com](http://real-debrid.com/), [rehost.to](http://rehost.to/) 
 - mirror detection within packages 
-- integration of [bjoern](http://web.archive.org/web/20151015032522/https://github.com/jonashaag/bjoern), (ultra lightweight) 
+- integration of [bjoern](https://github.com/jonashaag/bjoern), (ultra lightweight) 
 - a huge amount of bugfixes 
 - Debian: pyload-cli package without gui 
 - IPKG package for most routers, NAS 
@@ -48,7 +48,7 @@ API, more Information here: [http://docs.pyload.org](http://web.archive.org/web
 - new remote backend, xmlrpc now optional 
 - much faster connection for the clients, especially over slow internet 
 - pyLoad Android client 
-- [CaptchaTrader](http://web.archive.org/web/20151015032522/http://captchatrader.com/) Plugin 
+- [~~CaptchaTrader~~(Offline)](http://captchatrader.com/) Plugin 
 - Captcha input via IRC, XMMP, Android 
 - many bugfixes 
 
