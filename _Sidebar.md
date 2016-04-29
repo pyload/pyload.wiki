@@ -18,7 +18,7 @@ Sitemap:
 * [pyload is not starting](https://github.com/pyload/pyload/wiki/pyload-is-not-starting)
 
 # Using pyLoad
-* ~~The big manual (documentation)~~
+* [The big manual (documentation)](http://web.archive.org/web/20151020080034/http://docs.pyload.org/)
 * [Frequently Asked Questions (FAQ)](https://github.com/pyload/pyload/wiki/Frequently-Asked-Questions-(FAQ))
 * ~~Tips and Tricks~~
 * [Reconnect](https://github.com/pyload/pyload/wiki/Reconnect)
