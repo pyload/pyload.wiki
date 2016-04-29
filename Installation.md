@@ -1,10 +1,8 @@
-## [Installation]()
 
-###### 
 
 If u are using Windows, Ubuntu or Debian so simply can install a package from the Download page, otherwise these HowTo's may be helpful.
 
-### [Overview]()
+### Overview
 
 ###### 
 
@@ -15,7 +13,7 @@ To install pyLoad you will have to to the following:
 - extract the archive 
 - configuration 
 
-### [Step-by-step instructions]()
+### Step-by-step instructions
 
 ###### 
 
