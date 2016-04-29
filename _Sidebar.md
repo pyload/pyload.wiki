@@ -4,21 +4,21 @@ Sitemap:
 
 
 # Information & Installing pyLoad
-* Download pyLoad
-* Screenshots
+* [Download pyLoad](https://github.com/pyload/pyload/wiki/Download)
+* [Screenshots](https://github.com/pyload/pyload/wiki/Screenshots)
 * [Changelog](https://github.com/pyload/pyload/wiki/Changelog)
-* Installation
-* Installing pyLoad on a Router
-* Configuration
-* Function Overview
+* [Installation](https://github.com/pyload/pyload/wiki/Screenshots)
+* [Installing pyLoad on a Router](https://github.com/pyload/pyload/wiki/Install-pyload-on-a-Router)
+* [Configuration](https://github.com/pyload/pyload/wiki/Configuration)
+* [Function Overview](https://github.com/pyload/pyload/wiki/Funktion-Overview)
 * Supported Hoster in pyLoad
-* pyload is not starting
+* [pyload is not starting](https://github.com/pyload/pyload/wiki/pyload-is-not-starting)
 
 # Using pyLoad
 * The big manual (documentation)
-* Frequently Asked Questions (FAQ)
+* [Frequently Asked Questions (FAQ)](https://github.com/pyload/pyload/wiki/Frequently-Asked-Questions-(FAQ))
 * Tips and Tricks
-* Reconnect
+* [Reconnect](https://github.com/pyload/pyload/wiki/Reconnect)
 * Problems with current Hg version
 
 # Customizing pyLoad
