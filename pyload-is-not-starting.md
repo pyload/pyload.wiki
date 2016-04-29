@@ -1,12 +1,12 @@
 If your pyLoadCore.py is not starting, please follow following steps to find out what's wrong.
 
-## [is python ok?]()
+## is python ok?
 
-### [Windows]()
+### Windows
 
 …
 
-#### [Linux]()
+#### Linux
 
 If you are using a Debian-based system, like most distributions like Ubuntu, type «python» in your console.
 
@@ -20,7 +20,7 @@ If the output is something like
 
 you can exclude that python is the matter.
 
-#### [ask for help]()
+#### ask for help
 
 If you couldn't find the error, please contact the pyLoad team
 
