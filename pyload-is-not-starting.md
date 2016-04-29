@@ -13,6 +13,7 @@ If you are using a Debian-based system, like most distributions like Ubuntu, typ
 If the output is something like
 
 `Python 2.6.4rc2 (r264rc2:75497, Oct 20 2009, 02:55:11)`
+
 `[GCC 4.4.1] on linux2`
 
 `Type "help", "copyright", "credits" or "license" for more information.`
