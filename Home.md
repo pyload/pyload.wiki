@@ -23,7 +23,7 @@ Some main advantages at a glance:
 - including premium support, captcha recognition, reconnect feature 
 - DLC, CCF, RSDF support 
 - easily remote accessible via webinterface or GUI 
-- free support at [~~irc~~](https://github.com/pyload/) or [~~forum~~](https://github.com/pyload/pyload/) ~~
+- free support at **irc.freedomirc.net:#pyload** or [~~forum~~](https://github.com/pyload/pyload/)
 - released under GPL
 
 Below you find an excerpt of pyLoads plugins and features. For more information and some tutorials take a look into the [pyLoad Community Wiki](https://github.com/pyload/pyload/wiki/).
@@ -39,10 +39,11 @@ Modern Webinterface with nice AJAX support, written in django.
 
 ~~### Command Line Interface~~
 ~~Control pyLoad from your terminal. (not working on windows)~~
->Not working anymore
+>Not under active deveopment to my knowledge
 
-### Graphical User Interface 
-GUI written in pyQt available for every OS.
+~~### Graphical User Interface~~
+~~GUI written in pyQt available for every OS.~~
+>Not under active deveopment to my knowledge
 
 ### Android Client
 Let you control pyLoad from your smarthphone.
@@ -56,5 +57,5 @@ Automatically process catpchas for some hoster, when tesseract and pil is availa
 ### UnRar
 Automatically unrar your downloaded files when they are finished.
 
-### Click and Load 2 + FlashGot
-JDownloaders Click and Load Support (only working when pyLoad runs locally)
+### Click'n'Load 2 and FlashGot
+[JDownloaders Click'n'Load](http://www.jdownloader.org/knowledge/wiki/glossary/cnl2) Support (only working when pyLoad runs locally)
