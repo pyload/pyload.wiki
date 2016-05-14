@@ -2,7 +2,7 @@
 
 # Welcome to pyload-Wiki!
 ## Important information
- * **A lot of information has to be corrected** -  [**Take a look!!!**](https://github.com/pyload/pyload/wiki/Wiki-ToDo!)
+ * **A lot of information have to be corrected** -  [**Take a look!!!**](https://github.com/pyload/pyload/wiki/Wiki-ToDo!)
 
 ## Overview
 This wiki is the first resource to go when you want information or when you need help for pyLoad. The wiki is open to everyone so be encourage to edit the pages and contribute to the wiki.
