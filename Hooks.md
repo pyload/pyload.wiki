@@ -1,14 +1,14 @@
-## Hooks[](http://web.archive.org/web/20150908115005/http://docs.pyload.org/write_hooks.html#hooks)
+## Hooks
 
-A Hook is a python file which is located at `module/plugins/hooks`. The [HookManager](http://web.archive.org/web/20150908115005/http://docs.pyload.org/module/module.HookManager.HookManager.html#module.HookManager.HookManager) will load it automatically on startup. Only one instance exists over the complete lifetime of pyload. Your hook can interact on various events called by the [HookManager](http://web.archive.org/web/20150908115005/http://docs.pyload.org/module/module.HookManager.HookManager.html#module.HookManager.HookManager), do something complete autonomic and has full access to the [Api](http://web.archive.org/web/20150908115005/http://docs.pyload.org/module/module.Api.Api.html#module.Api.Api) and every detail of pyLoad. The UpdateManager, CaptchaTrader, UnRar and many more are realised as hooks.
+A Hook is a python file which is located at `module/plugins/hooks`. The [HookManager](https://github.com/pyload/pyload/wiki/module.HookManager.HookManager will load it automatically on startup. Only one instance exists over the complete lifetime of pyload. Your hook can interact on various events called by the [HookManager](https://github.com/pyload/pyload/wiki/module.HookManager.HookManager), do something complete autonomic and has full access to the [Api](https://github.com/pyload/pyload/wiki/module.Api.Api) and every detail of pyLoad. The UpdateManager, CaptchaTrader, UnRar and many more are realised as hooks.
 
-### Hook header[](http://web.archive.org/web/20150908115005/http://docs.pyload.org/write_hooks.html#hook-header)
+### Hook header
 
-Your hook needs to subclass [Hook](http://web.archive.org/web/20150908115005/http://docs.pyload.org/module/module.plugins.Hook.Hook.html#module.plugins.Hook.Hook) and will inherit all of its method, make sure to check its documentation!
+Your hook needs to subclass [Hook](https://github.com/pyload/pyload/wiki/module.plugins.Hook.Hook) and will inherit all of its method, make sure to check its documentation!
 
 All Hooks should start with something like this:
 
-```
+```python
 from module.plugins.Hook import Hook
 
 class YourHook(Hook):
@@ -22,21 +22,21 @@ class YourHook(Hook):
 ```
 All meta-data is defined in the header, you need at least one option at `__config__` so the user can toggle your hook on and off. Dont’t overwrite the `init` method if not neccesary, use `setup` instead.
 
-### Using the Config[](http://web.archive.org/web/20150908115005/http://docs.pyload.org/write_hooks.html#using-the-config)
+### Using the Config
 
 We are taking a closer look at the `__config__` parameter. You can add more config values as desired by adding tuples of the following format to the config list: `("name", "type", "description","default value")`. When everything went right you can access the config values with `self.getConfig(name)` and `self.setConfig(name,value`.
 
-### Interacting on Events[](http://web.archive.org/web/20150908115005/http://docs.pyload.org/write_hooks.html#interacting-on-events)
+### Interacting on Events
 
 The next step is to think about where your Hook action takes places.
 
-The easiest way is to overwrite specific methods defined by the [Hook](http://web.archive.org/web/20150908115005/http://docs.pyload.org/module/module.plugins.Hook.Hook.html#module.plugins.Hook.Hook) base class. The name is indicating when the function gets called. See [Hook](http://web.archive.org/web/20150908115005/http://docs.pyload.org/module/module.plugins.Hook.Hook.html#module.plugins.Hook.Hook) page for a complete listing.
+The easiest way is to overwrite specific methods defined by the [Hook](https://github.com/pyload/pyload/wiki/module.plugins.Hook.Hook) base class. The name is indicating when the function gets called. See [Hook](https://github.com/pyload/pyload/wiki/module.plugins.Hook.Hook) page for a complete listing.
 
-You should be aware of the arguments the Hooks are called with, whether its a [PyFile](http://web.archive.org/web/20150908115005/http://docs.pyload.org/module/module.PyFile.PyFile.html#module.PyFile.PyFile) or [PyPackage](http://web.archive.org/web/20150908115005/http://docs.pyload.org/module/module.PyPackage.PyPackage.html#module.PyPackage.PyPackage) you should read its related documentation to know how to access her great power and manipulate them.
+You should be aware of the arguments the Hooks are called with, whether its a [PyFile](https://github.com/pyload/pyload/wiki/module.PyFile.PyFile) or [PyPackage](https://github.com/pyload/pyload/wiki/module.PyPackage.PyPackage) you should read its related documentation to know how to access her great power and manipulate them.
 
 A basic excerpt would look like:
 
-```
+```python
 from module.plugins.Hook import Hook
 
 class YourHook(Hook):
@@ -52,11 +52,11 @@ class YourHook(Hook):
 ```
 Another important feature to mention can be seen at the `__threaded__` parameter. Function names listed will be executed in a thread, in order to not block the main thread. This should be used for all kind of longer processing tasks.
 
-Another and more flexible and powerful way is to use event listener. All hook methods exists as event and very useful additional events are dispatched by the core. For a little overview look at[HookManager](http://web.archive.org/web/20150908115005/http://docs.pyload.org/module/module.HookManager.HookManager.html#module.HookManager.HookManager). Keep in mind that you can define own events and other people may listen on them.
+Another and more flexible and powerful way is to use event listener. All hook methods exists as event and very useful additional events are dispatched by the core. For a little overview look at[HookManager](https://github.com/pyload/pyload/wiki/module.HookManager.HookManager). Keep in mind that you can define own events and other people may listen on them.
 
 For your convenience it’s possible to register listeners automatical via the `event_map` attribute. It requires a _dict_ hat maps event names to function names or a _list_ of function names. It’s important that all names are strings
 
-```
+```python
 from module.plugins.Hook import Hook
 
 class YourHook(Hook):
@@ -77,17 +77,17 @@ class YourHook(Hook):
         print "The underlying event (allDownloadsFinished) for this method is not available through the base class"
 ```
 
-An advantage of the event listener is that you are able to register and remove the listeners at runtime. Use _self.manager.addEvent(“name”, function)_, _self.manager.removeEvent(“name”, function)_ and see doc for [HookManager](http://web.archive.org/web/20150908115005/http://docs.pyload.org/module/module.HookManager.HookManager.html#module.HookManager.HookManager). Contrary to `event_map`, `function` has to be a reference and **not** a _string_.
+An advantage of the event listener is that you are able to register and remove the listeners at runtime. Use _self.manager.addEvent(“name”, function)_, _self.manager.removeEvent(“name”, function)_ and see doc for [HookManager](https://github.com/pyload/pyload/wiki/module.HookManager.HookManager). Contrary to `event_map`, `function` has to be a reference and **not** a _string_.
 
 We introduced events because it scales better if there a a huge amount of events and hooks. So all future interaction will be exclusive available as event and not accessible through overwriting hook methods. However you can safely do this, it will not be removed and is easier to implement.
 
-### Providing RPC services[](http://web.archive.org/web/20150908115005/http://docs.pyload.org/write_hooks.html#providing-rpc-services)
+### Providing RPC services
 
-You may noticed that pyLoad has an [Api](http://web.archive.org/web/20150908115005/http://docs.pyload.org/module/module.Api.Api.html#module.Api.Api), which can be used internal or called by clients via RPC. So probably clients want to be able to interact with your hook to request it’s state or invoke some action.
+You may noticed that pyLoad has an [Api](https://github.com/pyload/pyload/wiki/module.Api.Api), which can be used internal or called by clients via RPC. So probably clients want to be able to interact with your hook to request it’s state or invoke some action.
 
 Sounds complicated but is very easy to do. Just use the `Expose` decorator:
 
-```
+```python
 from module.plugins.Hook import Hook, Expose
 
 class YourHook(Hook):
@@ -100,21 +100,21 @@ class YourHook(Hook):
         print "Invoked with", arg
 ```
 
-Thats all, it’s available via the [Api](http://web.archive.org/web/20150908115005/http://docs.pyload.org/module/module.Api.Api.html#module.Api.Api) now. If you want to use it read [_How to access the API_](http://web.archive.org/web/20150908115005/http://docs.pyload.org/access_api.html#access-api). Here is a basic example:
+Thats all, it’s available via the [Api](https://github.com/pyload/pyload/wiki/module.Api.Api) now. If you want to use it read [_How to access the API_](https://github.com/pyload/pyload/wiki/How-to-access-the-API). Here is a basic example:
 
-```
+```python
 #Assuming client is a ThriftClient or Api object
 
 print client.getServices()
 print client.call(ServiceCall("YourHook", "invoke", "an argument"))
 ```
-### Providing status information[](http://web.archive.org/web/20150908115005/http://docs.pyload.org/write_hooks.html#providing-status-information)
+### Providing status information[](https://github.com/pyload/pyload/wiki/Hooks#providing-status-information)
 
-Your hook can store information in a `dict` that can easily be retrievied via the [Api](http://web.archive.org/web/20150908115005/http://docs.pyload.org/module/module.Api.Api.html#module.Api.Api).
+Your hook can store information in a `dict` that can easily be retrievied via the [Api](https://github.com/pyload/pyload/wiki/module.Api.Api).
 
 Just store everything in `self.info`.
 
-```
+```python
 from module.plugins.Hook import Hook
 
 class YourHook(Hook):
@@ -130,14 +130,13 @@ class YourHook(Hook):
 ```
 Usable with:
 
-```
+```python
 #Assuming client is a ThriftClient or Api object
 
 print client.getAllInfo()
 ```
 
-### Example[](http://web.archive.org/web/20150908115005/http://docs.pyload.org/write_hooks.html#example)
-
+### Example
 > Sorry but you won’t find an example here ;-)
 
 > Look at `module/plugins/hooks` and you will find plenty examples there.
