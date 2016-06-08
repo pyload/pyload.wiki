@@ -24,39 +24,40 @@
 
 ***
 
-# Documentation (Work in Progress)
+# Documentation
 
 #####  How to access the API
- * [Overview](#)
- * [Using Thrift](#)
- * [Using HTTP/JSON](#)
+* [How to access the Api](https://github.com/pyload/pyload/wiki/How-to-access-the-API)
+ * [Overview](https://github.com/pyload/pyload/wiki/How-to-access-the-API#overview)
+ * [Using Thrift](https://github.com/pyload/pyload/wiki/How-to-access-the-API#using-thrift)
+ * [Using HTTP/JSON](https://github.com/pyload/pyload/wiki/How-to-access-the-API#example)
 
 ##### How to extend pyLoad
-* [Hooks](#)
- * [Hook header](#)
- * [Using the Config](#)
- * [Interacting on Events](#)
- * [Providing RPC services](#)
- * [Providing status information](#)
- * [Example](#)
-* [Plugins](#)
- * [Plugin header](#)
- * [Hoster plugins](#)
- * [Wait times](#)
- * [Captcha decrypting](#)
- * [Crypter](#)
- * [Examples](#)
+* [Hooks](https://github.com/pyload/pyload/wiki/Hooks)
+ * [Hook header](https://github.com/pyload/pyload/wiki/Hooks#hook-header)
+ * [Using the Config](https://github.com/pyload/pyload/wiki/Hooks#using-the-config)
+ * [Interacting on Events](https://github.com/pyload/pyload/wiki/Hooks#interacting-on-events)
+ * [Providing RPC services](https://github.com/pyload/pyload/wiki/Hooks#providing-rpc-services)
+ * [Providing status information](https://github.com/pyload/pyload/wiki/Hooks#providing-status-information)
+ * [Example](https://github.com/pyload/pyload/wiki/Hooks#example)
+* [Plugins](https://github.com/pyload/pyload/wiki/Plugins)
+ * [Plugin header](https://github.com/pyload/pyload/wiki/Plugins#plugin-header)
+ * [Hoster plugins](https://github.com/pyload/pyload/wiki/Plugins#hoster-plugins)
+ * [Wait times](https://github.com/pyload/pyload/wiki/Plugins#wait-times)
+ * [Captcha decrypting](https://github.com/pyload/pyload/wiki/Plugins#captcha-decrypting)
+ * [Crypter](https://github.com/pyload/pyload/wiki/Plugins#crypter)
+ * [Examples](https://github.com/pyload/pyload/wiki/Plugins#examples)
 
 ##### Module Overview
-* [module.Api.Api](#)
-* [module.plugins.Plugin.Base](#)
-* [module.plugins.Plugin.Plugin](#)
-* [module.plugins.Crypter.Crypter](#)
-* [module.plugins.Account.Account](#)
-* [module.plugins.Hook.Hook](#)
-* [module.HookManager.HookManager](#)
-* [module.PyFile.PyFile](#)
-* [module.PyPackage.PyPackage](#)
+* [module.Api.Api](https://github.com/pyload/pyload/wiki/module.Api.Api)
+* [module.plugins.Plugin.Base](https://github.com/pyload/pyload/wiki/module.plugins.Plugin.Base)
+* [module.plugins.Plugin.Plugin](https://github.com/pyload/pyload/wiki/module.plugins.Plugin.Plugin)
+* [module.plugins.Crypter.Crypter](https://github.com/pyload/pyload/wiki/module.plugins.Crypter.Crypter)
+* [module.plugins.Account.Account](https://github.com/pyload/pyload/wiki/module.plugins.Account.Account)
+* [module.plugins.Hook.Hook](https://github.com/pyload/pyload/wiki/module.plugins.Hook.Hook)
+* [module.HookManager.HookManager](https://github.com/pyload/pyload/wiki/module.HookManager.HookManager)
+* [module.PyFile.PyFile](https://github.com/pyload/pyload/wiki/module.PyFile.PyFile)
+* [module.PyPackage.PyPackage](https://github.com/pyload/pyload/wiki/module.PyPackage.PyPackage)
 
 ***
 
