@@ -1,5 +1,3 @@
-## How to access the API
-
 pyLoad has a very powerfull API with can be accessed in several ways.
 
 ### Overview
