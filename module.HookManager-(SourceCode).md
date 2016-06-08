@@ -30,7 +30,7 @@ from module.PluginThread import HookThread
 from module.plugins.PluginManager import literal_eval
 from utils import lock
 
-[docs]class HookManager:
+class HookManager:
     """Manages hooks, delegates and handles Events.
 
         Every plugin can define events, \
@@ -62,7 +62,7 @@ from utils import lock
 
     """
 
-[docs]    def __init__(self, core):
+    def __init__(self, core):
         self.core = core
         self.config = self.core.config
 
@@ -268,11 +268,11 @@ from utils import lock
     def startThread(self, function, *args, **kwargs):
         t = HookThread(self.core.threadManager, function, args, kwargs)
 
-[docs]    def activePlugins(self):
+    def activePlugins(self):
         """ returns all active plugins """
         return [x for x in self.plugins if x.isActivated()]
 
-[docs]    def getAllInfo(self):
+    def getAllInfo(self):
         """returns info stored by hook plugins"""
         info = {}
         for name, plugin in self.pluginMap.iteritems():
@@ -290,19 +290,19 @@ from utils import lock
 
         return info
 
-[docs]    def addEvent(self, event, func):
+    def addEvent(self, event, func):
         """Adds an event listener for event name"""
         if event in self.events:
             self.events[event].append(func)
         else:
             self.events[event] = [func]
 
-[docs]    def removeEvent(self, event, func):
+    def removeEvent(self, event, func):
         """removes previously added event listener"""
         if event in self.events:
             self.events[event].remove(func)
 
-[docs]    def dispatchEvent(self, event, *args):
+    def dispatchEvent(self, event, *args):
         """dispatches event with args"""
         if event in self.events:
             for f in self.events[event]:
