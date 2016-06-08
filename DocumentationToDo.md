@@ -12,3 +12,5 @@
 
 
 best wishes: Jonn3y
+
+PS: The DocsClone is based on [http://web.archive.org/web/20151020080034/http://docs.pyload.org/](http://web.archive.org/web/20151020080034/http://docs.pyload.org/)
