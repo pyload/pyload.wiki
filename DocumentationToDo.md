@@ -1,0 +1,12 @@
+#ToDo!
+* **copy:** I have to copy the whole content!
+* **link-adaption:** I have to fix a lot of links and maybe some details!
+* **update:** Someone (a Dev) has to correct outdated information! 
+* **copy:** re-mark code as code!
+
+![](http://progressed.io/bar/10?title=copy) ![](http://progressed.io/bar/0?title=link-adaption) ![](http://progressed.io/bar/0?title=update) 
+ 
+* **I guarantee for nothing! A lot of information have to be corrected maybe. **
+
+
+best wishes: Jonn3y
