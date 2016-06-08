@@ -49,16 +49,15 @@
  * [Examples](https://github.com/pyload/pyload/wiki/Plugins#examples)
 
 ##### Module Overview
-* modules
- * [module.Api.Api](https://github.com/pyload/pyload/wiki/module.Api.Api)
- * [module.plugins.Plugin.Base](https://github.com/pyload/pyload/wiki/module.plugins.Plugin.Base)
- * [module.plugins.Plugin.Plugin](https://github.com/pyload/pyload/wiki/module.plugins.Plugin.Plugin)
- * [module.plugins.Crypter.Crypter](https://github.com/pyload/pyload/wiki/module.plugins.Crypter.Crypter)
- * [module.plugins.Account.Account](https://github.com/pyload/pyload/wiki/module.plugins.Account.Account)
- * [module.plugins.Hook.Hook](https://github.com/pyload/pyload/wiki/module.plugins.Hook.Hook)
- * [module.HookManager.HookManager](https://github.com/pyload/pyload/wiki/module.HookManager.HookManager)
- * [module.PyFile.PyFile](https://github.com/pyload/pyload/wiki/module.PyFile.PyFile)
- * [module.PyPackage.PyPackage](https://github.com/pyload/pyload/wiki/module.PyPackage.PyPackage)
+* [module.Api.Api](https://github.com/pyload/pyload/wiki/module.Api.Api)
+* [module.plugins.Plugin.Base](https://github.com/pyload/pyload/wiki/module.plugins.Plugin.Base)
+* [module.plugins.Plugin.Plugin](https://github.com/pyload/pyload/wiki/module.plugins.Plugin.Plugin)
+* [module.plugins.Crypter.Crypter](https://github.com/pyload/pyload/wiki/module.plugins.Crypter.Crypter)
+* [module.plugins.Account.Account](https://github.com/pyload/pyload/wiki/module.plugins.Account.Account)
+* [module.plugins.Hook.Hook](https://github.com/pyload/pyload/wiki/module.plugins.Hook.Hook)
+* [module.HookManager.HookManager](https://github.com/pyload/pyload/wiki/module.HookManager.HookManager)
+* [module.PyFile.PyFile](https://github.com/pyload/pyload/wiki/module.PyFile.PyFile)
+* [module.PyPackage.PyPackage](https://github.com/pyload/pyload/wiki/module.PyPackage.PyPackage)
 
 ***
 
