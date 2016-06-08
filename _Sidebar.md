@@ -22,6 +22,7 @@
 * [Submit bugs and feature wishes](https://github.com/pyload/pyload/issues)
 * [Development Resources](https://github.com/pyload/pyload/wiki/Development)
 
+***
 
 # Documentation (Work in Progress)
 
@@ -57,6 +58,7 @@
 * [module.PyFile.PyFile]()
 * [module.PyPackage.PyPackage]()
 
+***
 
 # ToDo-List
 * [ToDo](https://github.com/pyload/pyload/wiki/Wiki-ToDo!)
