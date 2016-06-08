@@ -1,4 +1,4 @@
-![Image](http://web.archive.org/web/20150217140457im_/http://pyload.org/_media/pyload_logo.png)
+![Image](https://raw.githubusercontent.com/pyload/pyload/master/docs/resources/banner.png)
 
 # Welcome to pyload-Wiki!
 ## Important information
