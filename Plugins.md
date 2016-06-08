@@ -78,4 +78,4 @@ They can access all the methods from [Plugin](http://web.archive.org/web/201509
 
 ### Examples[](http://web.archive.org/web/20150908080303/http://docs.pyload.org/write_plugins.html#examples)
 
-Best examples are already existing plugins in `module/plugins/.
+Best examples are already existing plugins in `module/plugins/`.
