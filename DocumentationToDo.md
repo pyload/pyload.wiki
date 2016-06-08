@@ -1,6 +1,7 @@
 #ToDo!
 * **copy:** I have to copy the whole content!
 * **link-adaption:** I have to fix a lot of links and maybe some details!
+* **link-adaption:** Add Links from Api-List to every single entry!
 * **update:** Someone (a Dev) has to correct outdated information! 
 * **copy:** re-mark code as code!
 
