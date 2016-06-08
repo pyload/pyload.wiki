@@ -52,27 +52,27 @@ The whole SourceCode can be found here: [(SourceCode)](https://github.com/pyload
  `interval`   int(x=0) -> int or long 
  
 ***
-####`interval`_ = 60
+####`interval` = 60
 
-periodic call interval in secondc
+periodic call interval in seconds
 ***
-####`info`_ = None
+####`info` = None
 
 Provide information in dict here, usable by API getInfo
 ***
-####`cb`_ = None
+####`cb` = None
 
 Callback of periodical job task, used by hookmanager
 ***
-####`manager`_ = None
+####`manager` = None
 
 HookManager
 ***
-####`event_map`_ = None
+####`event_map` = None
 
 automatically register event listeners for functions, attribute will be deleted dont use it yourself
 ***
-####`event_list`_ = None
+####`event_list` = None
 
 List of events the plugin can handle, name the functions exactly like eventname.
 ***
