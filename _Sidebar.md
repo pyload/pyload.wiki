@@ -22,5 +22,41 @@
 * [Submit bugs and feature wishes](https://github.com/pyload/pyload/issues)
 * [Development Resources](https://github.com/pyload/pyload/wiki/Development)
 
-# Wiki
+
+# Documentation (Work in Progress)
+
+#####  How to access the API
+ * [Overview]()
+ * [Using Thrift]()
+ * [Using HTTP/JSON]()
+
+##### How to extend pyLoad
+* [Hooks]()
+ * [Hook header]()
+ * [Using the Config]()
+ * [Interacting on Events]()
+ * [Providing RPC services]()
+ * [Providing status information]()
+ * [Example]()
+* [Plugins]()
+ * [Plugin header]()
+ * [Hoster plugins]()
+ * [Wait times]()
+ * [Captcha decrypting]()
+ * [Crypter]()
+ * [Examples]()
+
+##### Module Overview
+* [module.Api.Api]()
+* [module.plugins.Plugin.Base]()
+* [module.plugins.Plugin.Plugin]()
+* [module.plugins.Crypter.Crypter]()
+* [module.plugins.Account.Account]()
+* [module.plugins.Hook.Hook]()
+* [module.HookManager.HookManager]()
+* [module.PyFile.PyFile]()
+* [module.PyPackage.PyPackage]()
+
+
+# ToDo-List
 * [ToDo](https://github.com/pyload/pyload/wiki/Wiki-ToDo!)
