@@ -440,7 +440,7 @@ A short description for every setting
 
 <td class="col0">adress</td>
 
-<td class="col1">[http://localhost:8080](/web/20151016043716/http://localhost:8080/ "http://localhost:8080")</td>
+<td class="col1">http://localhost:8080</td>
 
 <td class="col2">Proxy address</td>
 
