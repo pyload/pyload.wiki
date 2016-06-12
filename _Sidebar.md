@@ -12,7 +12,7 @@
 * [Supported Hoster in pyLoad](https://github.com/pyload/pyload/wiki/Supported-Hoster)
 
 # Using pyLoad
-* [The big manual (documentation)](http://web.archive.org/web/20151020080034/http://docs.pyload.org/)
+* [Documentation (See below!)](https://github.com/pyload/pyload/wiki/How-to-access-the-API)
 * [Frequently Asked Questions (FAQ)](https://github.com/pyload/pyload/wiki/Frequently-Asked-Questions-(FAQ))
 * [Reconnect](https://github.com/pyload/pyload/wiki/Reconnect)
 * [pyload is not starting](https://github.com/pyload/pyload/wiki/pyload-is-not-starting)
