@@ -112,7 +112,7 @@ API, more Information here: [http://docs.pyload.org (web.archive.org)](http://w
 - Youtube HD 
 - new watchfolder for container (links.txt included) 
 
-###### 0.3
+###### 0.3.0
 
 - client ↔ core connection over XMLRPC 
 - rewritten webinterface 
