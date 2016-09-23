@@ -25,4 +25,6 @@ Depending on your operating system see the following pages for a detailed instal
 
 [Step-by-step for Mac OS](https://github.com/pyload/pyload/wiki/Step-by-Step-Installation-(Mac-OS))
 
+[Step-by-step for DSM](https://github.com/pyload/pyload/wiki/Install-pyload-on-(DSM))
+
 [Step-by-step for Router](https://github.com/pyload/pyload/wiki/Install-pyload-on-a-Router)
