@@ -7,6 +7,7 @@
  * [Windows](https://github.com/pyload/pyload/wiki/Step-by-Step-Installation-(Windows))
  * [Linux](https://github.com/pyload/pyload/wiki/Step-by-Step-Installation-(Linux))
  * [Mac OS X](https://github.com/pyload/pyload/wiki/Step-by-Step-Installation-(Mac-OS))
+ * [DSM](https://github.com/pyload/pyload/wiki/Step-by-Step-Installation-(DSM))
  * [Router](https://github.com/pyload/pyload/wiki/Install-pyload-on-a-Router)
 * [Configuration](https://github.com/pyload/pyload/wiki/Configuration)
 * [Supported Hoster in pyLoad](https://github.com/pyload/pyload/wiki/Supported-Hoster)
