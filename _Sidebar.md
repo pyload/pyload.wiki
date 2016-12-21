@@ -9,6 +9,7 @@
  * [Mac OS X](https://github.com/pyload/pyload/wiki/Step-by-Step-Installation-(Mac-OS))
  * [DSM](https://github.com/pyload/pyload/wiki/Step-by-Step-Installation-(DSM))
  * [Router](https://github.com/pyload/pyload/wiki/Install-pyload-on-a-Router)
+ * [RaspberryPi](https://github.com/pyload/pyload/wiki/Step-by-Step-Installation-(RaspberryPi))
 * [Configuration](https://github.com/pyload/pyload/wiki/Configuration)
 * [Supported Hoster in pyLoad](https://github.com/pyload/pyload/wiki/Supported-Hoster)
 
