@@ -14,10 +14,9 @@
 * [Supported Hoster in pyLoad](https://github.com/pyload/pyload/wiki/Supported-Hoster)
 
 # Using pyLoad
-* [Documentation (See below!)](https://github.com/pyload/pyload/wiki/How-to-access-the-API)
 * [Frequently Asked Questions (FAQ)](https://github.com/pyload/pyload/wiki/Frequently-Asked-Questions-(FAQ))
 * [Reconnect](https://github.com/pyload/pyload/wiki/Reconnect)
-* [pyload is not starting](https://github.com/pyload/pyload/wiki/pyload-is-not-starting)
+* [pyLoad is not starting](https://github.com/pyload/pyload/wiki/pyload-is-not-starting)
 
 # Customizing pyLoad
 * ~~Talk to other users and the pyLoad team in the IRC channel~~
@@ -26,7 +25,7 @@
 
 ***
 
-# Documentation 0.4.9
+# Documentation (v0.4.9)
 
 #####  How to access the API
 * [How to access the Api](https://github.com/pyload/pyload/wiki/How-to-access-the-API)
@@ -63,6 +62,6 @@
 
 ***
 
-# ToDo-List
-* [WikiToDo](https://github.com/pyload/pyload/wiki/Wiki-ToDo!)
-* [DocsToDo](https://github.com/pyload/pyload/wiki/DocumentationToDo)
+# TO-DO List
+* [Wiki](https://github.com/pyload/pyload/wiki/Wiki-ToDo!)
+* [Docs](https://github.com/pyload/pyload/wiki/DocumentationToDo)
