@@ -4,7 +4,7 @@ v0.4.9 (and earlier)
 Features
 --------
 
-  - [Function Overview](https://github.com/pyload/pyload/wiki/Function-Overview)
+  - [Overview](https://github.com/pyload/pyload/wiki/Function-Overview)
   - [Screenshots](https://github.com/pyload/pyload/wiki/Screenshots)
   - [Supported Hosters](https://github.com/pyload/pyload/wiki/Supported-Hoster)
 
