@@ -1,4 +1,4 @@
-![Image](https://raw.githubusercontent.com/pyload/pyload/master/docs/resources/banner.png)
+<p align="center"><a href="https://pyload.net/"><img src="https://raw.githubusercontent.com/pyload/pyload/master/docs/resources/banner.png" alt="pyLoad" /></a></p>
 
 Welcome to the pyLoad Wiki!
 ===========================
