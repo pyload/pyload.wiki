@@ -33,7 +33,7 @@ To get libmozjs running with pyLoad we need to create a symlink.
 Now we can download the current version of pyLoad and install that. We are using the current git version which is usually a bit newer that the latest release.
 
     cd /opt
-    sudo git clone https://github.com/pyload/pyload.git
+    sudo git clone -b stable https://github.com/pyload/pyload.git
     cd pyload
     sudo -u pyload python pyLoadCore.py
 
