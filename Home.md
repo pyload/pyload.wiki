@@ -25,7 +25,7 @@ Some main advantages at a glance:
 - including premium support, captcha recognition, reconnect feature 
 - DLC, CCF, RSDF support 
 - easily remote accessible via webinterface or GUI 
-- free support at **irc.freedomirc.net:#pyload** or [~~forum~~](https://github.com/pyload/pyload/)
+- free support at **irc.freedomirc.net:#pyload** or at [Gitter](https://gitter.im/pyload/pyload)
 - released under GPL
 
 Below you find an excerpt of pyLoads plugins and features. For more information and some tutorials take a look into the [pyLoad Community Wiki](https://github.com/pyload/pyload/wiki/).
