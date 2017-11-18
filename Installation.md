@@ -1,6 +1,6 @@
 For now please follow the [Guide](https://github.com/pyload/pyload/issues/2000) from @GammaC0de:
 - Get and install pyLoad for your OS from https://github.com/pyload/pyload/releases
-- Replace the `<pyload directory>/module/plugins/hooks/UpdateManager.py` file with this one: https://github.com/pyload/pyload/raw/353c6692afdec4b6108555725cb5db46d02ed816/module/plugins/hooks/UpdateManager.py
+- Replace the `<pyload directory>/module/plugins/hooks/UpdateManager.py` file with this one: https://gist.github.com/GammaC0de/a77279b6588c11aed9c9/raw/830cb0161b416a5328e32516067608cd2cfdd031/UpdateManager.py
   > NOTE: <pyload directory> 99% of the times resides either in /usr/share/pyload or /opt/share/pyload.
 - Start pyLoad
 - Wait for update to finish
