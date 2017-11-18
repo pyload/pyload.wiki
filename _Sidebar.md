@@ -34,11 +34,9 @@ Usage
 Development
 -----------
 
-- ~~Talk to other users and the pyLoad team in the IRC channel~~
 - [Report an Issue](https://github.com/pyload/pyload/issues)
 - [Submit a Code Contribution](https://github.com/pyload/pyload/pulls)
 - [Resources](https://github.com/pyload/pyload/wiki/Development)
-
 
 Documentation
 -------------
