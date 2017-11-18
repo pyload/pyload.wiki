@@ -39,16 +39,17 @@ If you want to support our work you can donate, vote or tell you friends.
 ### Webinterface
 Modern Webinterface with nice AJAX support, written in django.
 
-~~### Command Line Interface~~
+### Command Line Interface
 ~~Control pyLoad from your terminal. (not working on windows)~~
 >Not under active deveopment to my knowledge
 
-~~### Graphical User Interface~~
+### Graphical User Interface
 ~~GUI written in pyQt available for every OS.~~
 >Not under active deveopment to my knowledge
 
 ### Android Client
 Let you control pyLoad from your smarthphone.
+>Not under active deveopment to my knowledge
 
 ### IRC, XMPP Interface
 Control pyLoad with your IRC client or chat messenger.
