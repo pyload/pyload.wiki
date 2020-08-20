@@ -1,4 +1,7 @@
-<p align="center"><a href="https://pyload.net/"><img src="https://raw.githubusercontent.com/pyload/pyload/master/docs/resources/banner.png" alt="pyLoad" /></a></p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/pyload/pyload/master/media/logo.png" alt="pyLoad" height="100" />
+</p>
+<h2></h2>
 
 Welcome to the pyLoad Wiki!
 ===========================
