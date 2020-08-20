@@ -3,11 +3,8 @@
 </p>
 <h2></h2>
 
-Welcome to the pyLoad Wiki!
-===========================
-
 > **Note:**
-> The pyLoad Wiki is currently a WIP (Work-In-Process). See the [TO-DO list](https://github.com/pyload/pyload/wiki/Wiki-ToDo!).
+> The pyLoad Wiki is currently a WIP (Work-In-Process). See the [TO-DO](https://github.com/pyload/pyload/wiki/Wiki-ToDo!).
 
 ## Overview
 This wiki is the first resource to go when you want information or when you need help for pyLoad. The wiki is open to everyone so be encourage to edit the pages and contribute to the wiki.
