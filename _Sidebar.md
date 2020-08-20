@@ -1,5 +1,5 @@
-v0.4.9 (and earlier)
-====================
+pyLoad Stable
+=============
 
 Features
 --------
