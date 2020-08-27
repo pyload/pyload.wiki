@@ -1,1 +1,1 @@
-This page may no longer be valid. If you spot an error, please report it.
+This page may no longer be valid. If you find something wrong, please report it.
