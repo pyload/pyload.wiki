@@ -3,12 +3,14 @@
 </p>
 <h2></h2>
 
+<br />
+<br />
+
 > **Note:**
 > The pyLoad Wiki is currently a WIP (Work-In-Process). See the [TO-DO](https://github.com/pyload/pyload/wiki/Wiki-ToDo!).
 
 ## Overview
 This wiki is the first resource to go when you want information or when you need help for pyLoad. The wiki is open to everyone so be encourage to edit the pages and contribute to the wiki.
-
 
 ## Introduction 
 pyLoad is a fast, lightweight and full featured download manager for many One-Click-Hoster, container formats like DLC, video sites or just plain http/ftp links. It aims for low hardware requirements and platform independence to be runnable on all kind of systems (desktop pc, netbook, NAS, router).  
