@@ -1,5 +1,5 @@
-pyLoad Stable
-=============
+pyLoad
+======
 
 Features
 --------
