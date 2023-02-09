@@ -1,65 +1,92 @@
-### Installing pyLoad on a Raspberry Pi with Raspbian Jessie
+### Installing pyLoad on a Raspberry Pi with Raspbian Bullseye
 
-_All credits for this guide go to [eNBeWe](https://blog.enbewe.de/2016/03/26/installing-pyload-on-a-raspberry-pi-with-raspbian-jessie/)._
-__Thanks, mate!__
+In the following, I assume that you are running a Raspberry Pi with a recent version of Raspbian.<br>
+At the point of writing this means you are running some version of Debian Bullseye.
 
-In the following I assume that you are running a Raspberry Pi with a recent version of Raspbian. At the point of writing this means you are running some version of Debian Jessie.
+We will install the pyLoad using pip.
 
-First we are going to create a system user for running pyload.
+First we are going to create a system user for running pyLoad.
 
 	sudo adduser --system pyload
 
-Next we are installing some dependencies for pyLoad. First make sure that you have the following two lines in your */etc/apt/sources.list*
-
-	deb http://mirrordirector.raspbian.org/raspbian/ jessie main contrib non-free rpi
-	deb-src http://archive.raspbian.org/raspbian/ jessie main contrib non-free rpi
+Next we are installing some dependencies for pyLoad.
 
 Then we update our package list and install the dependencies.
 
 	sudo apt-get update
-    sudo apt-get -y install git liblept4 python python-crypto python-pycurl python-imaging tesseract-ocr zip unzip python-openssl libmozjs-24-bin
-    sudo apt-get -y build-dep rar unrar-nonfree
-    sudo apt-get source -b unrar-nonfree
-    sudo dpkg -i unrar_*_armhf.deb
-    sudo rm -rf unrar-*
+	sudo apt install python3 python3-pip python3-pil python3-openssl libcurl4-openssl-dev libssl-dev p7zip ffmpeg tesseract-ocr
 
-Please notice the list of packages that are installed here. Most guides are installing rhino instead of libmozjs here. Both of these packages are JavaScript environments. The difference between rhino and libmozjs is the language they are implemented in. While rhino is implemented in Java libmozjs is using c\++. For this reason you need the whole Java execution environment on your system if you want to use rhino. I don’t think it is reasonable to install a complete java runtime on a server that should be running a python program. So I think the C++ implementation is superior in this point.
+Now we install pyLoad.
 
-To get libmozjs running with pyLoad we need to create a symlink.
+	sudo pip3 install --pre pyload-ng[all]
 
-	cd /usr/bin
-	ln -s js24 js
 
-Now we can download the current version of pyLoad and install that. We are using the current git version which is usually a bit newer that the latest release.
+For more information about this command see: https://pypi.org/project/pyload-ng/
 
-    cd /opt
-    sudo git clone -b stable https://github.com/pyload/pyload.git
-    cd pyload
-    sudo -u pyload python pyLoadCore.py
+pyLoad will be installed in: `/usr/local/bin/pyload`
 
-The last line should start the configuration wizard of pyload and create an initial setup. Just follow the on-screen instructions. If everything went well you should have a running pyLoad instance.
+Test pyload with calling pyload as user pyload.
 
-If you want to start pyload at every reboot you can create a systemd service file for that. Just create a new file
+	runuser -u pyload -- pyload
+
+pyLoad will start on `localhost:8000`.
+
+You can access the web UI from your local raspberry browser only since it is bound to `localhost`.
+
+In the web UI use user `pyload` and password `pyload` to do the configuration.
+
+If you are running headless and need to access the web UI from another host in your local network edit the file:
+`/home/pyload/.pyload/settings/pyload.cfg`
+
+In this file under the section webui - "Web Interface": you will find:
+
+	ip host : "IP address" = localhost
+
+change this to:
+
+	ip host : "IP address" = <your local ip>
+
+Then start
+
+	runuser -u pyload -- pyload
+
+You should be able to access the web UI now from any host on your local network with this `<your local ip>:8000`.
+
+
+If you want to start pyLoad at every reboot you can create a systemd service file for that. Just create a new file
 
     sudo nano /etc/systemd/system/pyload.service
 
 and dump the following code in there.
 
     [Unit]
-    Description=Python Downloader
-    After=network.target
+    Description=pyLoad Downloader
+    After=network-online.target nss-lookup.target local-fs.target remote-fs.target
 
     [Service]
     User=pyload
-    ExecStart=/usr/bin/python /opt/pyload/pyLoadCore.py
+    ExecStart=/usr/local/bin/pyload
 
     [Install]
     WantedBy=multi-user.target
 
-Now we need to activate this rule with systemd.
+Now we need to activate this rule with systemd:
 
 	sudo systemctl enable pyload.service
 
-After a reboot this should automatically be executed and you can see the status of the service with
+You can test the service by calling:
+
+	sudo systemctl start pyload
+
+And verify the start with:
 
 	sudo systemctl status pyload
+
+After a reboot, this should automatically be executed, and you can see the status of the service with
+
+	sudo systemctl status pyload
+
+
+To keep your installation up-to-date, issue the command:
+
+	sudo pip install --pre pyload-ng[all] -U
