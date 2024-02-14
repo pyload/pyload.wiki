@@ -1,4 +1,4 @@
-pyLoad has two configurations, core.xml is for the pyLoad Core, plugin.xml for all the plugins. These are located in module/config/.
+pyLoad has three configurations, `pyload.cfg` is for the pyLoad Core, `plugins.cfg` for all the plugins and `accounts.cfg` for all hoster accounts. These are located in module/config/.
 
 ### <a name="sections_of_config" id="sections_of_config">Sections of config</a>
 
