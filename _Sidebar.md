@@ -41,6 +41,10 @@ Development
 Documentation
 -------------
 
+### Overview (AI generated)
+
+- [DeepWiki](https://deepwiki.com/pyload/pyload)
+
 ### How to access the API
 
 - [How to access the Api](https://github.com/pyload/pyload/wiki/How-to-access-the-API)
