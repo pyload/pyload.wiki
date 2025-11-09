@@ -69,7 +69,7 @@ Documentation
   - [Crypter](https://github.com/pyload/pyload/wiki/Plugins#crypter)
   - [Examples](https://github.com/pyload/pyload/wiki/Plugins#examples)
 
-### Module Overview
+### API Reference
 
 - [module.Api.Api](https://github.com/pyload/pyload/wiki/module.Api.Api)
 - [module.plugins.Plugin.Base](https://github.com/pyload/pyload/wiki/module.plugins.Plugin.Base)
